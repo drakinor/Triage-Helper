@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local app/runtime data
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Sensitive/log artifacts
+*.log
+*.jsonl
+*.ndjson
+*.csv
+investigations/**
+
+# Environment/config secrets
+.env
+.env.*
+
+# Streamlit local state
+.streamlit/secrets.toml
